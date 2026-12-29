@@ -57,7 +57,6 @@ python beautiful.py
 | Path | Contents |
 | :--- | :--- |
 | `main_files/` | The two scripts, sample images and the dlib landmark model |
-| `archive/` | Image sets kept with the project. The scripts do not use them. |
 | `PhotoRetouch.pptx` | Project slides (Thai) |
 
 ## Known limits
